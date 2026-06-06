@@ -150,5 +150,17 @@ pip install -r requirements.txt --upgrade
 - App uses placeholder images as fallback — this is normal without an OMDb API key.
 
 ---
+** SCREENSHOTS OF THE APPLICATION **
+<img width="1247" height="975" alt="image" src="https://github.com/user-attachments/assets/f06e4055-2e45-4701-980a-c89b27d562bd" />
+<img width="1111" height="957" alt="image" src="https://github.com/user-attachments/assets/93756086-d8a9-46ee-9e5b-05f44dfce8f1" />
+<img width="1172" height="911" alt="image" src="https://github.com/user-attachments/assets/11fdc21f-955c-4855-86c7-3115c4b395fa" />
+<img width="1170" height="927" alt="image" src="https://github.com/user-attachments/assets/d41763a6-cb8f-4b1f-b1e3-717a08bb637c" />
+<img width="1187" height="962" alt="image" src="https://github.com/user-attachments/assets/30cc345b-c606-4bc3-a525-4ec81d1e63a7" />
+
+
+
+
+
+
 
 Made with ❤️ for Telugu Cinema | 2000–2024
